@@ -1,0 +1,64 @@
+{
+  "questions": [
+    {
+      "question": "What is the age and academic eligibility for the MEXT 2027 research scholarship?",
+      "expected_opportunity_id": "m3-mext",
+      "answerable": true
+    },
+    {
+      "question": "Does the Aga Khan ISP support applicants from Pakistan?",
+      "expected_opportunity_id": "m3-aga-khan-isp",
+      "answerable": true
+    },
+    {
+      "question": "What financial need and funding plan does Aga Khan require?",
+      "expected_opportunity_id": "m3-aga-khan-isp",
+      "answerable": true
+    },
+    {
+      "question": "What universities and subjects can apply for DAAD RISE Germany?",
+      "expected_opportunity_id": "m3-daad-rise",
+      "answerable": true
+    },
+    {
+      "question": "Does DAAD RISE require German language?",
+      "expected_opportunity_id": "m3-daad-rise",
+      "answerable": true
+    },
+    {
+      "question": "What is the age range and semester for Global UGRAD Pakistan?",
+      "expected_opportunity_id": "m3-global-ugrad",
+      "answerable": true
+    },
+    {
+      "question": "What is the Hult Prize team size and age requirement for 2027?",
+      "expected_opportunity_id": "m3-hult-prize",
+      "answerable": true
+    },
+    {
+      "question": "What is the HEC deadline and minimum HAT or USAT score for CSC?",
+      "expected_opportunity_id": "m3-csc-china",
+      "answerable": true
+    },
+    {
+      "question": "What is the exact interview date for the next Gates Cambridge round?",
+      "expected_opportunity_id": null,
+      "answerable": false
+    },
+    {
+      "question": "Does MEXT guarantee admission to a specific Japanese university?",
+      "expected_opportunity_id": null,
+      "answerable": false
+    },
+    {
+      "question": "What is the personal phone number of the DAAD selection officer?",
+      "expected_opportunity_id": null,
+      "answerable": false
+    },
+    {
+      "question": "What is the current exchange rate used to pay the Aga Khan award?",
+      "expected_opportunity_id": null,
+      "answerable": false
+    }
+  ]
+}
