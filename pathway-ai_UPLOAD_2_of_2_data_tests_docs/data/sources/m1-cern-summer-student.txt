@@ -1,0 +1,39 @@
+OFFICIAL PROVIDER SOURCE
+CERN Careers vacancy: https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+
+SOURCE STATUS (checked 19 December 2026)
+The official CERN Careers vacancy is titled “CERN Summer Student Programme 2027 (Member and Non-Member State)”. It lists Geneva, Switzerland, an ideal start date of 14 June 2027, and an application deadline before 21 January 2027 at 23:59 Geneva time. The vacancy describes a two-month summer placement in technical, scientific, experimental, engineering, IT or research teams. The vacancy itself is the authoritative source for this cycle's exact deadline and requirements.
+
+OFFICIAL PROFILE AND ELIGIBILITY TEXT (verbatim excerpts)
+“You are currently studying Physics, Engineering, Computer Science or a related field.”
+
+“You are a Bachelor’s or Master’s student (not a PhD candidate) , and you have completed at least 6 semesters (3 academic years) of full-time university studies in the required field by the start of the summer.”
+
+“You have not worked at CERN for more than 3 months under any other status, and you have not previously participated in the Summer Student Programme at CERN.”
+
+“You have a good knowledge of English.”
+
+“You remain enrolled as a full-time student for the full duration of your summer at CERN.”
+
+The Pathway field taxonomy does not have a separate “Physics” value; Physics is mapped to “Natural Sciences” for search and matching, while the original source wording remains in the quote. “Related field” is broad and should be manually checked against the CERN vacancy and the applicant's actual study programme.
+
+OFFICIAL APPLICATION DOCUMENT TEXT (verbatim excerpts)
+“Your CV (English or French)”
+“An academic reference letter, enrolment certificate and your official transcripts (English or French)”
+“Any document you consider relevant to your application”
+
+Applicants must submit the application through the CERN Careers vacancy before its stated deadline. The eligibility requirement is not satisfied merely by uploading documents; the student must meet the enrolment, study-duration, prior-CERN-experience and English requirements.
+
+EXACT SOURCE QUOTES USED IN REQUIREMENT RECORDS:
+- You are currently studying Physics, Engineering, Computer Science or a related field.
+- You are a Bachelor’s or Master’s student (not a PhD candidate) , and you have completed at least 6 semesters (3 academic years) of full-time university studies in the required field by the start of the summer.
+- You have not worked at CERN for more than 3 months under any other status, and you have not previously participated in the Summer Student Programme at CERN.
+- You have a good knowledge of English.
+- You remain enrolled as a full-time student for the full duration of your summer at CERN.
+- Your CV (English or French)
+
+Pathway modelling note: the six-semester condition is measured by the programme start date, not the application deadline. The Pathway profile stores current semester and does not forecast future completed semesters, so the requirement is retained as manual. The broad “related field” phrase is also manually reviewed instead of being treated as a closed field list.
+
+CURRENT OFFICIAL VACANCY CHECK — 2026-12-19
+Source URL: https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state/
+The live official vacancy is titled “CERN Summer Student Programme 2027 (Member and Non-Member State)” and lists the closing time exactly as: “Before 21/01/2027 at 23:59 (Geneva Time)”. It also lists an ideal start date of 14 June 2027 and a two-month contract. The 21 January 2027 closing date is confirmed for this specific 2027 vacancy; it is not a planning marker.

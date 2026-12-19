@@ -1,0 +1,985 @@
+[
+  {
+    "id": "m2-commonwealth-masters",
+    "title": "Commonwealth Master's Scholarships",
+    "provider": "Commonwealth Scholarship Commission (UK)",
+    "category": "Scholarship",
+    "host_countries": [
+      "United Kingdom"
+    ],
+    "study_levels": [
+      "Master"
+    ],
+    "fields": [
+      "Any"
+    ],
+    "funding": "Scholarship funding; exact award components depend on current scheme",
+    "open_date": null,
+    "deadline": "2026-10-20",
+    "timezone": "Europe/London",
+    "official_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "official_domain_note": "Official provider website",
+    "fee_required": false,
+    "description": "The 2027/28 cycle page reports that applications are closed; closing date was 20 October 2026. Use the latest published cycle only; the next cycle deadline is not published on the checked page. Pakistan is listed among eligible countries.",
+    "documents": [
+      "Full transcripts",
+      "Two references",
+      "Supporting documentation"
+    ],
+    "requirements": [
+      {
+        "id": "m2-commonwealth-masters-r1",
+        "opportunity_id": "m2-commonwealth-masters",
+        "field": "nationality",
+        "operator": "in",
+        "value": [
+          "Pakistan"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Must be a citizen/refugee of an eligible Commonwealth country",
+        "source_quote": "Be a citizen of or have been granted refugee status by an eligible Commonwealth country, or be a British Protected Person.",
+        "source_ref": "Applicant eligibility",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-commonwealth-masters-r2",
+        "opportunity_id": "m2-commonwealth-masters",
+        "field": "country_of_residence",
+        "operator": "in",
+        "value": [
+          "Pakistan"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Must be permanently resident in an eligible Commonwealth country",
+        "source_quote": "Be permanently resident in an eligible Commonwealth country.",
+        "source_ref": "Applicant eligibility",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-commonwealth-masters-r3",
+        "opportunity_id": "m2-commonwealth-masters",
+        "field": "completed_degree",
+        "operator": "contains_any",
+        "value": [
+          "Bachelor"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Must hold a qualifying first degree by September 2027",
+        "source_quote": "By September 2027, hold a first degree of at least upper second-class (2:1) honours standard, or a lower second-class degree and a relevant postgraduate qualification (usually a Master’s degree)*.",
+        "source_ref": "Applicant eligibility",
+        "applies_if": null,
+        "changeability": "time",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-commonwealth-masters-r4",
+        "opportunity_id": "m2-commonwealth-masters",
+        "field": "degree_level",
+        "operator": "in",
+        "value": [
+          "Master"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "The award supports full-time taught Master’s study",
+        "source_quote": "to undertake full-time taught Master’s study at a UK university.",
+        "source_ref": "Overview",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-commonwealth-masters-r5",
+        "opportunity_id": "m2-commonwealth-masters",
+        "field": "other",
+        "operator": "manual",
+        "value": "Hold a first degree at least upper second-class (2:1), or a lower second-class degree plus a relevant postgraduate qualification",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Meet the stated first-degree classification standard",
+        "source_quote": "By September 2027, hold a first degree of at least upper second-class (2:1) honours standard, or a lower second-class degree and a relevant postgraduate qualification (usually a Master’s degree)*.",
+        "source_ref": "Applicant eligibility",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-commonwealth-masters-r6",
+        "opportunity_id": "m2-commonwealth-masters",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Full transcripts and at least two references",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Prepare academic transcripts and references",
+        "source_quote": "Full transcripts detailing all higher education qualifications",
+        "source_ref": "Supporting documentation",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-commonwealth-masters-r7",
+        "opportunity_id": "m2-commonwealth-masters",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Required supporting documentation in the required format",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Submit supporting documentation in the required format",
+        "source_quote": "Have provided all supporting documentation in the required format.",
+        "source_ref": "Applicant eligibility",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      }
+    ],
+    "last_checked": "2026-12-19",
+    "version": 1
+  },
+  {
+    "id": "m2-daad-study",
+    "title": "DAAD Study Scholarships",
+    "provider": "DAAD (German Academic Exchange Service)",
+    "category": "Scholarship",
+    "host_countries": [
+      "Germany"
+    ],
+    "study_levels": [
+      "Master"
+    ],
+    "fields": [
+      "Computer Science",
+      "Engineering",
+      "Natural Sciences"
+    ],
+    "funding": "Monthly scholarship payments of 992 euros; insurance payments and travel allowance may apply",
+    "open_date": null,
+    "deadline": "2026-09-03",
+    "timezone": "Europe/Berlin",
+    "official_url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/?detail=57742130",
+    "official_domain_note": "Official provider website",
+    "fee_required": false,
+    "description": "The official DAAD database page reviewed is the 2027/28 Study Scholarships for STEM disciplines call. The official call PDF lists 3 September 2026 as the application deadline. It is a specific STEM track within DAAD study scholarships; check the database for country-specific application routing.",
+    "documents": [
+      "Degree certificate",
+      "Transcript",
+      "Language evidence",
+      "Admission/application documents"
+    ],
+    "requirements": [
+      {
+        "id": "m2-daad-study-r1",
+        "opportunity_id": "m2-daad-study",
+        "field": "completed_degree",
+        "operator": "contains_any",
+        "value": [
+          "Bachelor"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "A first university degree recognized in Germany is required by the deadline",
+        "source_quote": "You can apply if you have completed your studies with a first degree recognised in Germany (e.g. Bachelor's degree) by the application deadline at the latest.",
+        "source_ref": "Who can apply?",
+        "applies_if": null,
+        "changeability": "time",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-daad-study-r2",
+        "opportunity_id": "m2-daad-study",
+        "field": "other",
+        "operator": "manual",
+        "value": "Applicant must not already hold a Master’s degree by the deadline",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Applicants who already hold a Master’s degree cannot apply",
+        "source_quote": "If you already have a Master’s degree by the application deadline, you cannot apply.",
+        "source_ref": "Who can apply?",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-daad-study-r3",
+        "opportunity_id": "m2-daad-study",
+        "field": "field_of_study",
+        "operator": "in",
+        "value": [
+          "Computer Science",
+          "Engineering",
+          "Natural Sciences"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "The programme is for STEM subject areas",
+        "source_quote": "mathematics, computer science, natural sciences and engineering.",
+        "source_ref": "Objective / What can be funded?",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-daad-study-r4",
+        "opportunity_id": "m2-daad-study",
+        "field": "degree_level",
+        "operator": "in",
+        "value": [
+          "Master"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Funding is for a full Master’s degree",
+        "source_quote": "Funding is available for a complete Master's degree",
+        "source_ref": "What can be funded?",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-daad-study-r5",
+        "opportunity_id": "m2-daad-study",
+        "field": "other",
+        "operator": "manual",
+        "value": "The selected programme must be full-time, on-campus and tuition-free",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Study format and tuition conditions apply",
+        "source_quote": "full-time, on-campus",
+        "source_ref": "What can be funded?",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-daad-study-r6",
+        "opportunity_id": "m2-daad-study",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Provide proof of language ability required by the chosen programme",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Prepare language evidence for the language of instruction",
+        "source_quote": "When you apply to the DAAD for a scholarship, you must provide proof of your current level of proficiency in the language of instruction (German, English, or German and English) in your chosen study programme.",
+        "source_ref": "Language skills",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-daad-study-r7",
+        "opportunity_id": "m2-daad-study",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Submit the application using the relevant DAAD country-specific process",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Check the DAAD application procedure and required documents",
+        "source_quote": "Please read our important information for scholarship applicants / Section A, point 2.",
+        "source_ref": "Application requirements",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      }
+    ],
+    "last_checked": "2026-12-19",
+    "version": 1
+  },
+  {
+    "id": "m2-mitacs-globalink",
+    "title": "Mitacs Globalink Research Internship",
+    "provider": "Mitacs (Canada)",
+    "category": "Research",
+    "host_countries": [
+      "Canada"
+    ],
+    "study_levels": [
+      "Bachelor"
+    ],
+    "fields": [
+      "Any"
+    ],
+    "funding": "Travel, housing, enrollment, food/incidentals support and emergency health insurance",
+    "open_date": null,
+    "deadline": "2026-12-18",
+    "timezone": "Not specified",
+    "official_url": "https://www.mitacs.ca/our-programs/globalink-research-internship-students/",
+    "official_domain_note": "Official provider website",
+    "fee_required": false,
+    "description": "The Summer 2027 student call has concluded. The page says it is no longer accepting applications; no next-cycle deadline was published on the checked page. The date field is the check date solely to avoid inventing a future deadline; do not treat it as an announced deadline.",
+    "documents": [
+      "Academic transcript",
+      "Project selections",
+      "Passport information",
+      "Reference letter"
+    ],
+    "requirements": [
+      {
+        "id": "m2-mitacs-globalink-r1",
+        "opportunity_id": "m2-mitacs-globalink",
+        "field": "age",
+        "operator": "gte",
+        "value": 18,
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Applicants must be at least 18 at application",
+        "source_quote": "Be at least 18 years of age at the time of application",
+        "source_ref": "Eligibility, general requirements",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-mitacs-globalink-r2",
+        "opportunity_id": "m2-mitacs-globalink",
+        "field": "degree_level",
+        "operator": "in",
+        "value": [
+          "Bachelor"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Must be enrolled full-time in undergraduate or combined undergraduate/Master’s study",
+        "source_quote": "Be enrolled in a full-time undergraduate or combined undergraduate/master’s program at an eligible institution",
+        "source_ref": "Eligibility, general requirements",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-mitacs-globalink-r3",
+        "opportunity_id": "m2-mitacs-globalink",
+        "field": "other",
+        "operator": "manual",
+        "value": "Have one to three semesters remaining in the program as of fall 2027",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Must have one to three semesters remaining as of fall 2027",
+        "source_quote": "Have one to three semesters remaining in their program as of fall 2027",
+        "source_ref": "Eligibility, general requirements",
+        "applies_if": null,
+        "changeability": "time",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-mitacs-globalink-r4",
+        "opportunity_id": "m2-mitacs-globalink",
+        "field": "graduation_window",
+        "operator": "between",
+        "value": [
+          "2027-10-31",
+          "2030-07-31"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Rejected: the quoted graduation window appears in another international partner section, not the Pakistan 2027 cohort eligibility section.",
+        "source_quote": "Earliest graduation date (i.e. applicants cannot graduate before): October 31st 2027. Latest graduation date (i.e. applicants cannot graduate after): July 31st 2030.",
+        "source_ref": "Pakistan - 2027 Cohort Eligibility",
+        "applies_if": null,
+        "changeability": "time",
+        "approval_state": "rejected",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-mitacs-globalink-r5",
+        "opportunity_id": "m2-mitacs-globalink",
+        "field": "other",
+        "operator": "manual",
+        "value": "Meet the Pakistan cohort minimum cumulative grade point average of 80%",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Pakistan-specific minimum cumulative grade point average is 80%; check your institution grading scheme",
+        "source_quote": "Minimum cumulative grade point average: 80%",
+        "source_ref": "Pakistan - 2027 Cohort Eligibility",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-mitacs-globalink-r6",
+        "opportunity_id": "m2-mitacs-globalink",
+        "field": "other",
+        "operator": "manual",
+        "value": "Must be able to complete 12 consecutive weeks during the permitted internship period",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Internship availability is required",
+        "source_quote": "Be available to complete an internship lasting 12 consecutive weeks between May 1 and October 31.",
+        "source_ref": "Eligibility, general requirements",
+        "applies_if": null,
+        "changeability": "time",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-mitacs-globalink-r7",
+        "opportunity_id": "m2-mitacs-globalink",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Prepare an academic transcript and professor reference letter",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Prepare supporting academic documents",
+        "source_quote": "Obtain a reference letter from a professor.",
+        "source_ref": "How to Apply",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      }
+    ],
+    "last_checked": "2026-12-19",
+    "version": 1
+  },
+  {
+    "id": "m2-un-internship",
+    "title": "United Nations Internship Programme",
+    "provider": "United Nations",
+    "category": "Internship",
+    "host_countries": [
+      "Multiple duty stations"
+    ],
+    "study_levels": [
+      "Bachelor",
+      "Master",
+      "PhD"
+    ],
+    "fields": [
+      "Any"
+    ],
+    "funding": "Compensation and funding vary by internship vacancy; check each posting",
+    "open_date": null,
+    "deadline": "2026-12-18",
+    "timezone": "Varies by vacancy",
+    "official_url": "https://www.un.org/en/academic-impact/page/internships",
+    "official_domain_note": "Official provider website",
+    "fee_required": false,
+    "description": "The UN Academic Impact official internship FAQ describes general eligibility but individual vacancies have their own dates and conditions. No universal deadline is published; the date field is the check date, not an announced closing date.",
+    "documents": [],
+    "requirements": [
+      {
+        "id": "m2-un-internship-r1",
+        "opportunity_id": "m2-un-internship",
+        "field": "other",
+        "operator": "manual",
+        "value": "Be enrolled in or have graduated within one year from a Bachelor’s, Master’s or Ph.D. programme",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Must be enrolled in or recently graduated (within one year) from an eligible degree programme",
+        "source_quote": "are enrolled in or recently graduated (within 1 year) from a Bachelor’s, Master’s, or Ph.D. program",
+        "source_ref": "Internship FAQ – eligibility",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-un-internship-r3",
+        "opportunity_id": "m2-un-internship",
+        "field": "other",
+        "operator": "manual",
+        "value": "Demonstrate strong command of English or French",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Must have strong command of English or French; no numeric test threshold is stated",
+        "source_quote": "have strong command of English or French",
+        "source_ref": "Internship FAQ – eligibility",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-un-internship-r4",
+        "opportunity_id": "m2-un-internship",
+        "field": "other",
+        "operator": "manual",
+        "value": "Must not be the child or sibling of a UN Secretariat staff member",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "A family relationship exclusion applies",
+        "source_quote": "are not the child or sibling of a UN Secretariat staff member.",
+        "source_ref": "Internship FAQ – eligibility",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-un-internship-r5",
+        "opportunity_id": "m2-un-internship",
+        "field": "documents",
+        "operator": "manual",
+        "value": "No universal documents list is provided on the general FAQ; check the vacancy notice for required materials",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Check the vacancy notice for its own application materials; the general FAQ does not give a universal list",
+        "source_quote": "Intern duties vary by office",
+        "source_ref": "Internship FAQ",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-un-internship-r6",
+        "opportunity_id": "m2-un-internship",
+        "field": "other",
+        "operator": "manual",
+        "value": "Review the requirements and deadline on the specific vacancy notice",
+        "unit": null,
+        "classification": "preferred",
+        "description": "The general FAQ does not establish a single vacancy deadline",
+        "source_quote": "Intern duties vary by office",
+        "source_ref": "Internship FAQ",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      }
+    ],
+    "last_checked": "2026-12-18",
+    "version": 1
+  },
+  {
+    "id": "m2-nasa-space-apps",
+    "title": "NASA International Space Apps Challenge",
+    "provider": "NASA",
+    "category": "Competition",
+    "host_countries": [
+      "Global"
+    ],
+    "study_levels": [],
+    "fields": [
+      "Any"
+    ],
+    "funding": "No participation fee; awards/prizes depend on the annual challenge",
+    "open_date": null,
+    "deadline": "2026-11-15",
+    "timezone": "Local Event time",
+    "official_url": "https://www.spaceappschallenge.org/2026/",
+    "official_domain_note": "Official provider website",
+    "fee_required": false,
+    "description": "The 2026 challenge page says the event is closed. Registration and project submission dates belong to the 2026 cycle; next cycle dates were not published on the checked page.",
+    "documents": [],
+    "requirements": [
+      {
+        "id": "m2-nasa-space-apps-r1",
+        "opportunity_id": "m2-nasa-space-apps",
+        "field": "other",
+        "operator": "manual",
+        "value": "The challenge is open to all ages",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "The challenge is open to participants of all ages",
+        "source_quote": "The NASA Space Apps Challenge is open to all ages!",
+        "source_ref": "Participant FAQs",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-nasa-space-apps-r2",
+        "opportunity_id": "m2-nasa-space-apps",
+        "field": "other",
+        "operator": "manual",
+        "value": "Create or log in to a NASA Space Apps account and register for the challenge",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Account creation and registration are required",
+        "source_quote": "The first step in your hackathon journey is to create a NASA Space Apps account or log in to your existing account.",
+        "source_ref": "Navigating Your Hackathon Journey",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-nasa-space-apps-r3",
+        "opportunity_id": "m2-nasa-space-apps",
+        "field": "other",
+        "operator": "manual",
+        "value": "Choose a Local Event or virtual Universal Event",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Participants must select an event",
+        "source_quote": "You may participate in an in-person or virtual Local Event near you or the virtual Universal Event if there is not an event near you.",
+        "source_ref": "Navigating Your Hackathon Journey",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-nasa-space-apps-r4",
+        "opportunity_id": "m2-nasa-space-apps",
+        "field": "other",
+        "operator": "manual",
+        "value": "Join or form a team and work on a selected challenge",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Team participation and challenge selection are part of the event",
+        "source_quote": "Local Event teams must have at least one (1) person and Universal Event teams must have at least two (2) people to be eligible for global judging.",
+        "source_ref": "Navigating Your Hackathon Journey",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-nasa-space-apps-r5",
+        "opportunity_id": "m2-nasa-space-apps",
+        "field": "other",
+        "operator": "manual",
+        "value": "Submit a project before the applicable event deadline",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Project submission is required for judging eligibility",
+        "source_quote": "You must click the “Submit for Judging” button prior to Sunday, November 15 at 11:59 p.m. local time of your Local Event.",
+        "source_ref": "2026 participant steps",
+        "applies_if": null,
+        "changeability": "time",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      }
+    ],
+    "last_checked": "2026-12-18",
+    "version": 1
+  },
+  {
+    "id": "m2-stipendium-hungaricum",
+    "title": "Stipendium Hungaricum Scholarship",
+    "provider": "Tempus Public Foundation (Hungary)",
+    "category": "Funded Programme",
+    "host_countries": [
+      "Hungary"
+    ],
+    "study_levels": [
+      "Bachelor",
+      "Master",
+      "PhD"
+    ],
+    "fields": [
+      "Any"
+    ],
+    "funding": "Tuition-free education, monthly stipend, accommodation contribution and medical insurance",
+    "open_date": null,
+    "deadline": "2027-01-15",
+    "timezone": "Europe/Budapest",
+    "official_url": "https://stipendiumhungaricum.hu/apply/",
+    "official_domain_note": "Official provider website",
+    "fee_required": false,
+    "description": "The official 2027/28 Tempus Public Foundation call sets the application deadline at 15 January 2027, 2:00 p.m. Central European Time. The call requires Pakistani applicants to apply through the responsible Sending Partner as well; the HEC Pakistan page checked on 19 December 2026 still showed the previous 2026/27 cycle, so a separate 2027/28 HEC closing time was not confirmed. Do not assume the previous HEC cycle's 4:00 p.m. PKT time applies; verify both portals before submitting.",
+    "documents": [
+      "Online application",
+      "Motivation letter",
+      "Language proficiency proof",
+      "School certificates and transcripts",
+      "Passport/ID"
+    ],
+    "requirements": [
+      {
+        "id": "m2-stipendium-hungaricum-r1",
+        "opportunity_id": "m2-stipendium-hungaricum",
+        "field": "other",
+        "operator": "manual",
+        "value": "Be at least 18 years old by the commencement of studies, no later than 31 August 2027",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Must be at least 18 by the start of studies (31 August 2027 at the latest); verify the exact date of birth.",
+        "source_quote": "A valid student application may be submitted by the applicant who is an adult and attains the age of 18 by the commencement of their studies, by 31 August of 2027 at the latest.",
+        "source_ref": "Application Guide, eligibility",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-18"
+      },
+      {
+        "id": "m2-stipendium-hungaricum-r2",
+        "opportunity_id": "m2-stipendium-hungaricum",
+        "field": "nationality",
+        "operator": "in",
+        "value": [
+          "Pakistan"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Applications are based on nationality and partner-country eligibility",
+        "source_quote": "Applicants with citizenship different from the sending country/territory.",
+        "source_ref": "Application Guide, eligibility",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-stipendium-hungaricum-r3",
+        "opportunity_id": "m2-stipendium-hungaricum",
+        "field": "other",
+        "operator": "manual",
+        "value": "Must meet the sending partner’s country-specific application and nomination procedure",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Applicants must also apply to their responsible sending partner",
+        "source_quote": "Applications will be considered eligible only if the responsible authorities of the Sending Partner nominate the applicant.",
+        "source_ref": "Application Guide, eligibility",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-stipendium-hungaricum-r4",
+        "opportunity_id": "m2-stipendium-hungaricum",
+        "field": "other",
+        "operator": "manual",
+        "value": "Selected study field and scholarship type must be available for the sending country",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Country agreements determine eligible fields and scholarship types",
+        "source_quote": "Applicants are eligible to apply only for those scholarship types and study fields that are determined in the educational cooperation programmes in effect between Hungary and the specific Sending Partner.",
+        "source_ref": "Apply page / Application Guide",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-stipendium-hungaricum-r5",
+        "opportunity_id": "m2-stipendium-hungaricum",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Upload proof of language proficiency at the level set by the host institution",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Language threshold depends on the selected programme",
+        "source_quote": "Students shall have a level of proficiency in the language of education as required by the Host Institution.",
+        "source_ref": "Proof of Language Proficiency",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-stipendium-hungaricum-r6",
+        "opportunity_id": "m2-stipendium-hungaricum",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Submit the online application by 15 January 2027 at 2 p.m. CET",
+        "unit": null,
+        "classification": "preferred",
+        "description": "The official timeline gives the submission date",
+        "source_quote": "The application must be submitted via the online application system by 15 January 2027, 2 p.m.",
+        "source_ref": "Application timeline",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-stipendium-hungaricum-r7",
+        "opportunity_id": "m2-stipendium-hungaricum",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Prepare programme-specific application documents and translations",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Document list varies by study programme",
+        "source_quote": "the applicants must fill out and save all requested information on the online application form in English",
+        "source_ref": "Application documents",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      }
+    ],
+    "last_checked": "2026-12-19",
+    "version": 1
+  },
+  {
+    "id": "m2-fulbright-pakistan",
+    "title": "Fulbright Foreign Student Program (Pakistan)",
+    "provider": "USEFP / U.S. Department of State",
+    "category": "Fellowship",
+    "host_countries": [
+      "United States"
+    ],
+    "study_levels": [
+      "Master",
+      "PhD"
+    ],
+    "fields": [
+      "Any"
+    ],
+    "funding": "Tuition, required textbooks, airfare, living stipend and health insurance",
+    "open_date": null,
+    "deadline": "2026-04-01",
+    "timezone": "Asia/Karachi",
+    "official_url": "https://usefp.org/scholarships/fulbright-degree.cfm",
+    "official_domain_note": "Official provider website",
+    "fee_required": false,
+    "description": "The USEFP page lists the 2026 cycle as closed with an April 1, 2026 deadline. The next cycle was not published on the checked page; this record reflects the most recent published cycle.",
+    "documents": [
+      "Application form",
+      "Three reference letters",
+      "GRE score report",
+      "Scanned transcripts and grading-scale explanation"
+    ],
+    "requirements": [
+      {
+        "id": "m2-fulbright-pakistan-r1",
+        "opportunity_id": "m2-fulbright-pakistan",
+        "field": "nationality",
+        "operator": "in",
+        "value": [
+          "Pakistan"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Applicants must be Pakistani citizens",
+        "source_quote": "Pakistani citizens with strong academic histories, residing (throughout the process) in Pakistan and committed to returning and serving Pakistan are welcome to apply.",
+        "source_ref": "Eligibility Criteria",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-fulbright-pakistan-r2",
+        "opportunity_id": "m2-fulbright-pakistan",
+        "field": "country_of_residence",
+        "operator": "in",
+        "value": [
+          "Pakistan"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Applicants must reside in Pakistan throughout the process",
+        "source_quote": "residing (throughout the process) in Pakistan",
+        "source_ref": "Eligibility Criteria",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-fulbright-pakistan-r3",
+        "opportunity_id": "m2-fulbright-pakistan",
+        "field": "completed_degree",
+        "operator": "contains_any",
+        "value": [
+          "Bachelor"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Master’s applicants need 16 years of formal education",
+        "source_quote": "For the Master's degree program, eligible candidates will have either a four-year Bachelor's degree or a Bachelor's and Master's combination totalling 16 years of formal education from an accredited university.",
+        "source_ref": "Eligibility Criteria",
+        "applies_if": null,
+        "changeability": "time",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-fulbright-pakistan-r4",
+        "opportunity_id": "m2-fulbright-pakistan",
+        "field": "completed_degree",
+        "operator": "contains_any",
+        "value": [
+          "Master"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "PhD applicants need a Master’s, M.Phil. or comparable 18-year qualification",
+        "source_quote": "For the PhD degree program, eligible applicants will have a Master's, M.Phil or comparable degree (a minimum of 18 years of formal education) from an accredited university.",
+        "source_ref": "Eligibility Criteria",
+        "applies_if": {
+          "field": "degree_level",
+          "operator": "in",
+          "value": [
+            "PhD"
+          ]
+        },
+        "changeability": "time",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-fulbright-pakistan-r5",
+        "opportunity_id": "m2-fulbright-pakistan",
+        "field": "other",
+        "operator": "manual",
+        "value": "Clinical medicine is not an eligible discipline",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Clinical medicine is excluded",
+        "source_quote": "For both the Master’s and PhD programs, all academic disciplines are eligible, except clinical medicine.",
+        "source_ref": "Eligibility Criteria",
+        "applies_if": null,
+        "changeability": "unchangeable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-fulbright-pakistan-r6",
+        "opportunity_id": "m2-fulbright-pakistan",
+        "field": "other",
+        "operator": "manual",
+        "value": "GRE General is required, with at least 145 on each section",
+        "unit": null,
+        "classification": "mandatory",
+        "description": "GRE General is required for all applicants",
+        "source_quote": "The Graduate Record Examination (GRE General) is required for all applicants. Under the new scoring system, a minimum score of 145 is required on each section of the GRE examination, with a higher score on the section most applicable to your field of study.",
+        "source_ref": "Programme details",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      },
+      {
+        "id": "m2-fulbright-pakistan-r7",
+        "opportunity_id": "m2-fulbright-pakistan",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Submit three reference letters, GRE score report and scanned transcripts",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Required supporting materials include references, GRE report and transcripts",
+        "source_quote": "A complete application package includes:",
+        "source_ref": "How to apply",
+        "applies_if": null,
+        "changeability": "addressable",
+        "approval_state": "approved",
+        "last_verified": "2026-12-19"
+      }
+    ],
+    "last_checked": "2026-12-19",
+    "version": 1
+  }
+]

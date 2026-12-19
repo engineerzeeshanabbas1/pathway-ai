@@ -1,0 +1,50 @@
+OFFICIAL PROVIDER SOURCE
+Imagine Cup 2027 FAQ: https://imaginecup.microsoft.com/en-US/Support/FAQ
+
+SOURCE STATUS (checked 18 December 2026)
+Microsoft's official FAQ describes Imagine Cup 2027 as a competition for eligible early-stage startups developing software-based products or services with commercial potential. It is not exclusively a student competition. The dedicated Student Startup category is for eligible student founders, but founders in other categories do not need to be students. The published application deadline is 11:59 p.m. CST on 28 February 2027. The official FAQ says the deadline and activities may change, so applicants should re-check the FAQ and official rules before submission.
+
+OFFICIAL ELIGIBILITY TEXT (verbatim excerpts)
+“Your startup must be a registered legal entity founded on or after November 2, 2024, and must not have raised Series C funding or later.”
+
+“Individual entrants must be at least 18 years old.”
+
+“A startup may register up to four official team members unless the competition website states otherwise.”
+
+“You and your startup must not be based in, organized in, headquartered in, or operating from any country or region subject to comprehensive U.S. sanctions administered by the U.S. Department of the Treasury’s Office of Foreign Assets Control (OFAC).”
+
+The FAQ also states that a valid Azure Subscription ID must be provided by the submission deadline: “a valid Azure Subscription ID by the Submission Deadline”. Microsoft may validate the subscription and the entrant's authority to use it. The Azure requirement is a submission/judging requirement rather than a personal academic eligibility criterion. The competition rules contain further technical, team, sanctions, and business-verification conditions; this short record is not a substitute for reading the full official rules.
+
+OFFICIAL JUDGING MATERIALS (verbatim excerpts)
+“A pitch deck”
+“A 2–3 minute product demonstration video”
+“An Azure architecture diagram or technical overview”
+“Written responses”
+
+Microsoft says participation does not guarantee startup credits, competition advancement, benefits or a prize. Teams should confirm the selected category, Azure requirements and all required application responses before submitting.
+
+EXACT SOURCE QUOTES USED IN REQUIREMENT RECORDS:
+- Your startup must be a registered legal entity founded on or after November 2, 2024, and must not have raised Series C funding or later.
+- Individual entrants must be at least 18 years old.
+- A startup may register up to four official team members unless the competition website states otherwise.
+- You and your startup must not be based in, organized in, headquartered in, or operating from any country or region subject to comprehensive U.S. sanctions administered by the U.S. Department of the Treasury’s Office of Foreign Assets Control (OFAC).
+- a valid Azure Subscription ID by the Submission Deadline
+- A pitch deck
+
+Additional exact official eligibility and Azure wording:
+“By February 28, your submitted solution must show at least $1 on 10 unique eligible Azure services within the Azure subscription you provide.”
+“Yes. Each workload must maintain at least $1 in spending starting in February 28, 2027 and as long as you are still actively competing in Imagine Cup.”
+“A startup may register up to four official team members unless the competition website states otherwise.”
+“Previous Imagine Cup winners are not eligible to participate.”
+
+Additional exact official opportunity-scope wording:
+“Imagine Cup 2027 is open to eligible early-stage startups developing software-based products or services with commercial potential.”
+
+Pathway modelling note: the FAQ excerpt states the minimum age but does not specify the exact age reference date. The shared engine evaluates age at the opportunity deadline, so this age condition is retained as manual rather than being automatically evaluated against an assumed date.
+
+VERBATIM EXCERPT — OFFICIAL IMAGINE CUP FAQ (checked 2026-12-19)
+Source URL: https://imaginecup.microsoft.com/en-us/support/faq
+- Applications close at 11:59 p.m. CST on February 28, 2027.
+- A pitch deck
+- A 2–3 minute product demonstration video
+- An Azure architecture diagram or technical overview

@@ -1,0 +1,46 @@
+OFFICIAL PROVIDER SOURCES
+Rules: https://summerofcode.withgoogle.com/rules/
+2027 official flyer: https://developers.google.com/open-source/gsoc/resources/downloads/GSoC2027Flyer.pdf
+2027 programme timeline and information: https://summerofcode.withgoogle.com/
+
+SOURCE STATUS (checked 18 December 2026)
+The official Google Summer of Code 2027 rules identify the requirements for GSoC Contributors. The official 2027 programme timeline states that contributor applications run from 15 March through 30 March 2027. This date is the published contributor application closing date for the 2027 cycle. GSoC is a global online open-source contribution programme; participation is not an ordinary employment placement, and the rules separately require participants to be eligible to work in their country of residence for the duration of the programme.
+
+OFFICIAL CONTRIBUTOR ELIGIBILITY TEXT (verbatim excerpts)
+A GSoC Contributor must:
+
+“be eighteen (18) years of age or older upon registration for the Program;”
+
+“for the duration of the Program, be eligible to work in the country in which they reside;”
+
+“be a student or a beginner to open source software development.”
+
+The rules also exclude people who are residents of or ordinarily reside in a United States embargoed country, or who are otherwise prohibited by applicable export controls and sanctions programmes. The contributor must also “not be an Organization Administrator or Mentor in the Program;” The rules separately exclude Google/affiliate employees and participating-organisation employees, contractors, officers or directors, as well as specified close family/household relationships with mentors or organisation administrators. Applicants must read the full current rules because the complete list of exclusions is longer than the short requirements displayed in this opportunity record.
+
+OFFICIAL PROPOSAL DEFINITION (verbatim excerpt)
+“Project Proposal” means a GSoC Contributor’s proposal for a Project.
+
+The contributor application must be submitted through the programme website during the published application period. Applicants are encouraged to contact participating organisations early and discuss project ideas before applying. A proposal is a central application submission; it is listed as a preferred checklist item in this dataset so the automated eligibility verdict is not incorrectly blocked merely because the proposal has not yet been uploaded.
+
+EXACT SOURCE QUOTES USED IN REQUIREMENT RECORDS:
+- be eighteen (18) years of age or older upon registration for the Program;
+- for the duration of the Program, be eligible to work in the country in which they reside;
+- be a student or a beginner to open source software development.
+- ordinarily reside in a United States embargoed country
+- not be a GSoC Contributor in the Program.
+- Project Proposal means a GSoC Contributor’s proposal for a Project.
+
+Additional exact official exclusion wording:
+“They are an employee (including intern), contractor, officer, or director of: Google or its affiliates, or an Organization or any of its affiliates.”
+
+Pathway modelling note: the official age rule is measured at registration. Because the shared eligibility engine evaluates age at the opportunity deadline, this rule is stored as manual rather than being evaluated using a potentially incorrect date.
+
+2027 official flyer eligibility wording (verbatim excerpts):
+“Applicants must be 18 years or older as of the date they register for the program.”
+“Students or beginners to open source (less than 2 years of experience in OSS).”
+The flyer gives the contributor application period as March 15–March 30, 2027.
+
+VERBATIM EXCERPT — OFFICIAL 2027 TIMELINE (checked 2026-12-19)
+Source URL: https://developers.google.com/open-source/gsoc/timeline
+- March 30 - 18:00 UTC
+- GSoC contributor application deadline

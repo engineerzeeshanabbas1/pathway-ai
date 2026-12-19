@@ -1,0 +1,26 @@
+OFFICIAL PROVIDER SOURCE
+Erasmus Mundus Joint Masters: https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters
+
+SOURCE STATUS (checked 18 December 2026)
+Erasmus Mundus Joint Masters are individual consortium-run master's programmes, not one single central scholarship with one universal application deadline. The European Commission says most applications are submitted between October and January for courses starting the following academic year. Each master's website publishes its own entry requirements, application steps and scholarship details. The JSON date of 31 January 2027 is therefore the end of the general published application window used as a planning proxy; it is not a universal consortium deadline. Applicants must open the exact master's programme page and verify the date.
+
+OFFICIAL ELIGIBILITY TEXT (verbatim excerpts)
+“have a bachelor’s degree (first degree), or be in your last year of bachelor studies”
+“graduate before the master’s programme starts”
+
+The European Commission also says:
+“You may also apply if you demonstrate a bachelor’s equivalent level of learning. This must be officially recognised, according to national legislation and practices, in the degree awarding country.”
+
+“Masters may also offer full scholarships to the best-ranked students worldwide.” Scholarship availability, ranking, selection and the documents required are determined by each consortium and its published call. The central European Commission page is useful for understanding the programme format but cannot determine an applicant's eligibility for a particular consortium without its own current admissions information.
+
+OFFICIAL PROGRAMME-SPECIFIC INFORMATION TEXT (verbatim excerpt)
+“Each master's website has all the details about the course of study, the list of the participating universities, the entry requirements and all the steps of the application process (with and without scholarship).”
+
+Erasmus Mundus Joint Masters typically last one to two academic years and may award a joint degree or multiple degrees. Scholarships may cover participation costs and contribute to travel, visa and living expenses; the actual scholarship terms must be checked for the selected programme.
+
+EXACT SOURCE QUOTES USED IN REQUIREMENT RECORDS:
+- have a bachelor’s degree (first degree), or be in your last year of bachelor studies
+- graduate before the master’s programme starts
+- You may also apply if you demonstrate a bachelor’s equivalent level of learning. This must be officially recognised, according to national legislation and practices, in the degree awarding country.
+- Masters may also offer full scholarships to the best-ranked students worldwide.
+- Each master's website has all the details about the course of study, the list of the participating universities, the entry requirements and all the steps of the application process (with and without scholarship).

@@ -1,0 +1,104 @@
+[
+  {
+    "id": "m0-example",
+    "title": "Example Master's Scholarship",
+    "provider": "Example Foundation",
+    "category": "Scholarship",
+    "host_countries": [
+      "United Kingdom"
+    ],
+    "study_levels": [
+      "Master"
+    ],
+    "fields": [
+      "Any"
+    ],
+    "funding": "Fully funded",
+    "open_date": "2026-08-01",
+    "deadline": "2027-03-01",
+    "timezone": "UTC",
+    "official_url": "https://example.org/scholarship",
+    "official_domain_note": "Provider's own domain",
+    "fee_required": false,
+    "description": "FORMAT EXAMPLE ONLY. Not a real opportunity. Do not copy its facts.",
+    "documents": [
+      "Passport copy",
+      "Two recommendation letters",
+      "Personal statement"
+    ],
+    "requirements": [
+      {
+        "id": "m0-example-r1",
+        "opportunity_id": "m0-example",
+        "field": "nationality",
+        "operator": "in",
+        "value": [
+          "Pakistan",
+          "India"
+        ],
+        "unit": null,
+        "classification": "mandatory",
+        "description": "Open to citizens of Pakistan and India",
+        "source_quote": "Applicants must be citizens of Pakistan or India.",
+        "source_ref": "Eligibility, para 1",
+        "applies_if": null,
+        "changeability": null,
+        "approval_state": "approved",
+        "last_verified": "2026-12-01"
+      },
+      {
+        "id": "m0-example-r2",
+        "opportunity_id": "m0-example",
+        "field": "cgpa",
+        "operator": "gte",
+        "value": 3.0,
+        "unit": "scale 4.0",
+        "classification": "mandatory",
+        "description": "Minimum CGPA 3.0 out of 4.0",
+        "source_quote": "A minimum CGPA of 3.0/4.0 is required.",
+        "source_ref": "Eligibility, para 2",
+        "applies_if": null,
+        "changeability": null,
+        "approval_state": "approved",
+        "last_verified": "2026-12-01"
+      },
+      {
+        "id": "m0-example-r3",
+        "opportunity_id": "m0-example",
+        "field": "language_test",
+        "operator": "gte",
+        "value": {
+          "IELTS": 6.5,
+          "TOEFL": 80
+        },
+        "unit": null,
+        "classification": "mandatory",
+        "description": "English test: IELTS 6.5 or TOEFL 80",
+        "source_quote": "IELTS 6.5 overall or TOEFL iBT 80.",
+        "source_ref": "Language requirements",
+        "applies_if": null,
+        "changeability": null,
+        "approval_state": "approved",
+        "last_verified": "2026-12-01"
+      },
+      {
+        "id": "m0-example-r4",
+        "opportunity_id": "m0-example",
+        "field": "documents",
+        "operator": "manual",
+        "value": "Two recommendation letters",
+        "unit": null,
+        "classification": "preferred",
+        "description": "Two recommendation letters",
+        "source_quote": "Two letters of recommendation must be submitted.",
+        "source_ref": "Documents",
+        "applies_if": null,
+        "changeability": null,
+        "approval_state": "approved",
+        "last_verified": "2026-12-01"
+      }
+    ],
+    "last_checked": "2026-12-01",
+    "version": 1
+  }
+]

@@ -1,0 +1,234 @@
+[
+  {
+    "id": "demo-ayesha",
+    "display_name": "Ayesha Khan",
+    "nationality": "Pakistan",
+    "country_of_residence": "Pakistan",
+    "institution": "Demo University",
+    "degree_level": "Bachelor",
+    "completed_degrees": [],
+    "field": "Computer Science",
+    "semester": 6,
+    "expected_graduation": "2027-06-30",
+    "birth_year": 2007,
+    "cgpa": 65.0,
+    "cgpa_scale": 100.0,
+    "skills": [
+      "Python",
+      "Research"
+    ],
+    "certificates": [],
+    "experience_months": 8,
+    "experiences": [
+      "Software volunteer"
+    ],
+    "publications": 0,
+    "language_scores": {},
+    "interests": [
+      "AI",
+      "Open source"
+    ],
+    "goals": "Explore funded undergraduate and technical opportunities; improve academic readiness.",
+    "unverified_fields": [],
+    "requirement_evidence": {
+      "m3-hult-prize-r3": {
+        "status": "met",
+        "evidence": "Synthetic demo team has three currently enrolled university members."
+      },
+      "m3-hult-prize-r4": {
+        "status": "met",
+        "evidence": "Synthetic demo venture is for-profit and aligned with UN Sustainable Development Goal 9."
+      },
+      "m3-hult-prize-r5": {
+        "status": "met",
+        "evidence": "Synthetic demo student is registered on this Hult Prize team only."
+      },
+      "m2-stipendium-hungaricum-r1": {
+        "status": "met",
+        "evidence": "Synthetic date of birth is in 2007; the student is over 18 by 31 August 2027."
+      },
+      "m3-csc-china-r2": {
+        "status": "met",
+        "evidence": "Synthetic demo student completed HSSC/FSc (12 years of education) and is under 25."
+      },
+      "m3-csc-china-r3": {
+        "status": "met",
+        "evidence": "Synthetic demo student has checked and meets the selected Chinese university admission conditions."
+      },
+      "m3-csc-china-r4": {
+        "status": "met",
+        "evidence": "Synthetic demo student is not receiving another scholarship."
+      },
+      "m3-csc-china-r8": {
+        "status": "met",
+        "evidence": "Synthetic demo student holds Pakistani nationality only and has no dual nationality."
+      },
+      "m1-turkiye-burslari-r1": {
+        "status": "met",
+        "evidence": "Synthetic demo student is Pakistani and has never held Turkish citizenship."
+      },
+      "m1-turkiye-burslari-r4": {
+        "status": "met",
+        "evidence": "Synthetic demo student expects to complete the current Bachelor degree by 30 June 2027."
+      },
+      "m1-turkiye-burslari-r5": {
+        "status": "met",
+        "evidence": "Synthetic demo student is enrolled at a university in Pakistan, not a Turkish university."
+      },
+      "m1-gsoc-r1": {
+        "status": "met",
+        "evidence": "Synthetic demo student is 20 years old at the time of GSoC 2027 registration."
+      },
+      "m1-gsoc-r2": {
+        "status": "met",
+        "evidence": "Synthetic demo student is a Pakistani citizen and is eligible to work in Pakistan throughout the programme."
+      },
+      "m1-gsoc-r3": {
+        "status": "met",
+        "evidence": "Synthetic demo student is currently enrolled in a Bachelor degree and has less than two years of open-source development experience."
+      },
+      "m1-gsoc-r4": {
+        "status": "met",
+        "evidence": "Synthetic demo student is not an organisation administrator or mentor in GSoC 2027."
+      },
+      "m1-gsoc-r5": {
+        "status": "met",
+        "evidence": "Synthetic demo student is not personally subject to applicable US sanctions or export restrictions and does not ordinarily reside in a comprehensively embargoed country."
+      },
+      "m1-gsoc-r7": {
+        "status": "met",
+        "evidence": "Synthetic demo student is not an employee, intern, contractor, officer or director of Google or a participating organisation."
+      },
+      "m1-imagine-cup-r1": {
+        "status": "met",
+        "evidence": "Synthetic demo entrant is 20 years old and meets the minimum age of 18."
+      },
+      "m1-imagine-cup-r2": {
+        "status": "met",
+        "evidence": "Synthetic demo startup is a registered legal entity incorporated in 2025, after 2 November 2024."
+      },
+      "m1-imagine-cup-r3": {
+        "status": "met",
+        "evidence": "Synthetic demo startup has not raised Series C funding or later."
+      },
+      "m1-imagine-cup-r4": {
+        "status": "met",
+        "evidence": "Synthetic demo entrant and startup are based in Pakistan and are not based in a comprehensively sanctioned region."
+      },
+      "m1-imagine-cup-r7": {
+        "status": "met",
+        "evidence": "Synthetic demo startup has three official team members, within the four-member maximum."
+      },
+      "m1-imagine-cup-r8": {
+        "status": "met",
+        "evidence": "Synthetic demo entrant has never previously won the Imagine Cup."
+      },
+      "m1-imagine-cup-r9": {
+        "status": "met",
+        "evidence": "Synthetic demo startup develops a software-based product with commercial potential."
+      }
+    }
+  },
+  {
+    "id": "demo-bilal",
+    "display_name": "Bilal Ahmed",
+    "nationality": "Pakistan",
+    "country_of_residence": "Pakistan",
+    "institution": "Demo Institute",
+    "degree_level": "Master",
+    "completed_degrees": [
+      "Bachelor"
+    ],
+    "field": "Engineering",
+    "semester": 2,
+    "expected_graduation": "2027-12-31",
+    "birth_year": 1998,
+    "cgpa": 2.8,
+    "cgpa_scale": 4.0,
+    "skills": [
+      "CAD",
+      "Python"
+    ],
+    "certificates": [],
+    "experience_months": 24,
+    "experiences": [
+      "Engineering assistant"
+    ],
+    "publications": 0,
+    "language_scores": {
+      "IELTS": 6.0
+    },
+    "interests": [
+      "Infrastructure"
+    ],
+    "goals": "Research opportunities",
+    "unverified_fields": []
+  },
+  {
+    "id": "demo-sara",
+    "display_name": "Sara Patel",
+    "nationality": "India",
+    "country_of_residence": "India",
+    "institution": "Demo Business School",
+    "degree_level": "Bachelor",
+    "completed_degrees": [],
+    "field": "Business",
+    "semester": 3,
+    "expected_graduation": "2028-06-30",
+    "birth_year": 2005,
+    "cgpa": 3.8,
+    "cgpa_scale": 4.0,
+    "skills": [
+      "Leadership",
+      "Excel"
+    ],
+    "certificates": [],
+    "experience_months": 4,
+    "experiences": [],
+    "publications": 0,
+    "language_scores": {
+      "IELTS": 7.5
+    },
+    "interests": [
+      "Entrepreneurship"
+    ],
+    "goals": "International exchange",
+    "unverified_fields": []
+  },
+  {
+    "id": "demo-daniel",
+    "display_name": "Daniel Okafor",
+    "nationality": "Nigeria",
+    "country_of_residence": "Nigeria",
+    "institution": "Demo Medical College",
+    "degree_level": "Master",
+    "completed_degrees": [
+      "Bachelor"
+    ],
+    "field": "Medicine & Health",
+    "semester": 2,
+    "expected_graduation": "2027-12-31",
+    "birth_year": 1997,
+    "cgpa": 3.6,
+    "cgpa_scale": 4.0,
+    "skills": [
+      "Clinical research"
+    ],
+    "certificates": [
+      "Research ethics"
+    ],
+    "experience_months": 30,
+    "experiences": [
+      "Research assistant"
+    ],
+    "publications": 2,
+    "language_scores": {
+      "IELTS": 7.0
+    },
+    "interests": [
+      "Public health"
+    ],
+    "goals": "Health research",
+    "unverified_fields": []
+  }
+]
