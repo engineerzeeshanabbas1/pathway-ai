@@ -2,7 +2,7 @@ import streamlit as st
 from core import store, theme, auth
 from views import dashboard, profile, radar, detail, roadmap, compare, events_feed, applications, copilot, curator, regional_radar, add_opportunity
 
-st.set_page_config(page_title="Pathway AI",page_icon=":material/explore:",layout="wide")
+st.set_page_config(page_title="Pathway AI",page_icon=":material/explore:",layout="wide",initial_sidebar_state="auto")
 theme.inject_css()
 store.init_db()
 
@@ -33,6 +33,15 @@ with st.sidebar:
             store.reset_demo(); auth.login_demo(auth.current_user_id()); st.rerun()
     if st.button("Sign out"):
         auth.logout(); st.rerun()
+
+if not st.session_state.get("_sb_open"):
+    st.session_state["_sb_open"]=True
+    import streamlit.components.v1 as components
+    components.html("""<script>
+    let n=0;const t=setInterval(()=>{n++;const d=window.parent.document;
+      if(window.parent.innerWidth>900){const b=d.querySelector('[data-testid="stExpandSidebarButton"],[data-testid="stSidebarCollapsedControl"] button,[data-testid="collapsedControl"] button');if(b){b.click();clearInterval(t);return;}}
+      if(d.querySelector('[data-testid="stSidebar"][aria-expanded="true"]')||n>20)clearInterval(t);},250);
+    </script>""",height=0)
 
 pages=[
     st.Page(modules["dashboard"],title="Dashboard",icon=":material/dashboard:",url_path="dashboard"),
